@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://b62hihpf0hvqj"]
+
+[ext_resource type="Script" uid="uid://c75ybhiabtx2j" path="res://control.gd" id="1_62e2m"]
+[ext_resource type="Script" uid="uid://dfeq8nmgns2hm" path="res://Presser.cs" id="2_qtu10"]
+[ext_resource type="Texture2D" uid="uid://yh24cuaddiun" path="res://icon.png" id="3_ee4bf"]
+
+[sub_resource type="Animation" id="Animation_qtu10"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible_characters")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [40]
+}
+
+[sub_resource type="Animation" id="Animation_ee4bf"]
+resource_name = "loop"
+length = 7.5
+loop_mode = 2
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:visible_characters")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3.5666666, 6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [76, 76, 400]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kbped"]
+_data = {
+&"RESET": SubResource("Animation_qtu10"),
+&"loop": SubResource("Animation_ee4bf")
+}
+
+[node name="Main" type="ColorRect" unique_id=139664765]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.12591085, 0.12591085, 0.12591082, 1)
+script = ExtResource("1_62e2m")
+
+[node name="Tray" type="Node" parent="." unique_id=32845285]
+
+[node name="TrayMenu" type="PopupMenu" parent="Tray" unique_id=1424069718]
+item_count = 2
+item_0/text = "Start"
+item_0/id = 2
+item_1/text = "Quit"
+item_1/id = 1
+
+[node name="StatusIndicator" type="StatusIndicator" parent="Tray" unique_id=1127637200]
+tooltip = "Edit macro"
+icon = ExtResource("3_ee4bf")
+menu = NodePath("../TrayMenu")
+
+[node name="Macro" type="Node" parent="." unique_id=973316650]
+script = ExtResource("2_qtu10")
+
+[node name="HBox3" type="HBoxContainer" parent="." unique_id=969452920]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -164.0
+offset_top = -96.0
+offset_right = 164.0
+offset_bottom = -65.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Text" type="Label" parent="HBox3" unique_id=1456000088]
+layout_mode = 2
+text = "Macro type:"
+vertical_alignment = 1
+
+[node name="Type" type="OptionButton" parent="HBox3" unique_id=1262136421]
+layout_mode = 2
+tooltip_text = "Drag edit: hold the edit keybind to open the editing 
+menu and select tiles, release to confirm.
+
+Spam edit: hold the edit keybind to continously edit."
+alignment = 1
+selected = 0
+item_count = 2
+popup/item_0/text = "Drag edit"
+popup/item_0/id = 0
+popup/item_1/text = "Spam edit"
+popup/item_1/id = 1
+
+[node name="HBox" type="HBoxContainer" parent="." unique_id=702932919]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -164.0
+offset_top = -41.0
+offset_right = 164.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Text" type="Label" parent="HBox" unique_id=1121927551]
+layout_mode = 2
+text = "Edit delay:"
+vertical_alignment = 1
+
+[node name="Delay" type="SpinBox" parent="HBox" unique_id=695331487]
+layout_mode = 2
+max_value = 1000.0
+value = 15.0
+alignment = 1
+suffix = "ms"
+
+[node name="HBox2" type="HBoxContainer" parent="." unique_id=1285005318]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -164.0
+offset_top = -7.0
+offset_right = 164.0
+offset_bottom = 24.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Text" type="Label" parent="HBox2" unique_id=570238803]
+layout_mode = 2
+text = "Edit keybind:"
+vertical_alignment = 1
+
+[node name="Bind" type="Button" parent="HBox2" unique_id=9023454]
+layout_mode = 2
+text = "G - Press to bind"
+
+[node name="Button" type="Button" parent="." unique_id=975556296]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -51.0
+offset_top = 64.0
+offset_right = 51.0
+offset_bottom = 106.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 24
+text = "START"
+
+[node name="Info" type="Label" parent="." unique_id=900433928]
+custom_minimum_size = Vector2(0, 1.79)
+layout_mode = 0
+offset_top = 349.0
+offset_right = 700.0
+offset_bottom = 499.0
+theme_override_colors/font_color = Color(0.6288588, 0.62885886, 0.6288588, 1)
+theme_override_constants/line_spacing = -1
+theme_override_font_sizes/font_size = 12
+text = "DON'T CLOSE THIS WINDOW OR IT WILL STOP.
+Use edit on release for it to work!
+Made by brbfr | github.com/brb-fr/EditMacro
+Not affiliated with Fortnite or Epic Games."
+horizontal_alignment = 1
+vertical_alignment = 2
+maximum_font_size = 16
+visible_characters = 40
+visible_ratio = 0.24390244
+
+[node name="Anim" type="AnimationPlayer" parent="Info" unique_id=873451076]
+libraries/ = SubResource("AnimationLibrary_kbped")
+autoplay = &"loop"
+
+[connection signal="id_pressed" from="Tray/TrayMenu" to="." method="_on_tray_menu_id_pressed"]
+[connection signal="pressed" from="HBox2/Bind" to="." method="_on_bind_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

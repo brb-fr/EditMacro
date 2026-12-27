@@ -1,0 +1,13 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1792761159
+control.gd::GDScript::7082275070069328675::1792760076::0::1::::<>Control<><>0<>0<><>::
+control.tscn::PackedScene::4618452732228726053::1792760997::0::1::::<><><>0<>0<><>::uid://c75ybhiabtx2j::::res://control.gd<>uid://cmx1bt8o0m4fd::::res://Tray.cs<>uid://dfeq8nmgns2hm::::res://Presser.cs<>uid://yh24cuaddiun::::res://icon.png
+export_presets.cfg::TextFile::-1::1792693804::0::1::::<><><>0<>0<><>::
+icon.png::CompressedTexture2D::1700674174366057629::1792760367::1792761159::1::::<><><>0<>0<>e2193f0f92e97537d5eddf8038c8e775<>res://godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
+Presser.cs::CSharpScript::7519494885000757894::1792760647::0::1::::<><><>0<>0<><>::
+Tray.cs::CSharpScript::5664169656584006673::1792760587::0::1::::<><><>0<>0<><>::
+::res://addons/::1792677910
+::res://addons/gd-global-input/::1792677910
+gd-global-input.gdextension::GDExtension::5565020203881021340::1792677910::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1792677910::0::1::::<><><>0<>0<><>::
+::res://addons/gd-global-input/windows/::1792761152
