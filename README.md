@@ -11,7 +11,7 @@ Hold the edit keybind to continously edit.
 # Contributions
 Anyone is welcome to contribute <3
 
-> [!WARNING] Disclaimer
+> [!WARNING]
 > Not affiliated with Fortnite or Epic Games, as "EditMacro" is a third-party service.
 
 - Nope this doesn't get you banned, it is NOT cheats.
