@@ -8,7 +8,6 @@ Hold the edit keybind to open the editing menu and select tiles, release to conf
 ## Spam edit (NOT RECOMMENDED FOR PLAY)
 Hold the edit keybind to continously edit.
 
-
 > [!WARNING]
 > Not affiliated with Fortnite or Epic Games, as "EditMacro" is a third-party service.
 
