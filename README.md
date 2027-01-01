@@ -1,6 +1,9 @@
 # EditMacro
 An edit macro for Fortnite made using C# with the [Godot Engine](https://godotengine.org) 
 
+# Latest release
+You can download the latest release [here](https://github.com/brb-fr/EditMacro/releases/latest).
+
 # Features
 ## Drag edit
 Hold the edit keybind to open the editing menu and select tiles, release to confirm.
