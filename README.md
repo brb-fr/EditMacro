@@ -2,7 +2,7 @@
 An edit macro for Fortnite made using C# with the [Godot Engine](https://godotengine.org) 
 
 # Latest release
-You can download the latest release [here](https://github.com/brb-fr/EditMacro/releases/latest).
+You can download the latest release [here](https://github.com/brb-fr/EditMacro/releases/download/stable).
 
 # Features
 ## Drag edit
